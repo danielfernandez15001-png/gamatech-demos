@@ -1,0 +1,116 @@
+:root {
+  color-scheme: dark;
+
+  --carbon-950: #0b0e13;
+  --carbon-900: #11161e;
+  --carbon-850: #171e29;
+  --carbon-800: #1f2836;
+  --carbon-700: #2c384a;
+  --steel-500: #5f7188;
+  --steel-400: #8fa0b5;
+  --steel-300: #bcc7d4;
+  --titanium-50: #f1f5f9;
+
+  --amber-500: #e58535;
+  --amber-400: #ef9b55;
+  --amber-950: #28190d;
+  --amber-700: #6b3c17;
+
+  --emerald-600: #16794b;
+  --emerald-700: #115f3a;
+  --emerald-300: #7ad3a7;
+  --emerald-950: #0d2419;
+  --emerald-750: #1e523a;
+
+  --slate-300: #93bce8;
+  --slate-950: #102033;
+  --slate-700: #2d517a;
+
+  --red-300: #f28b82;
+  --red-950: #2b1414;
+  --red-700: #8a3131;
+
+  --font-display: 'Archivo', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Azeret Mono', ui-monospace, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.35rem;
+  --text-2xl: clamp(1.45rem, 2.5vw, 2.05rem);
+  --text-3xl: clamp(1.9rem, 3.8vw, 3.1rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  --bg-canvas: var(--carbon-950);
+  --bg-panel: var(--carbon-900);
+  --bg-elevated: var(--carbon-850);
+  --bg-hover: var(--carbon-800);
+  --bg-input: var(--carbon-950);
+
+  --ink-primary: var(--titanium-50);
+  --ink-secondary: var(--steel-300);
+  --ink-muted: var(--steel-400);
+
+  --border-seam: var(--carbon-700);
+  --border-control: var(--steel-500);
+
+  --accent: var(--amber-500);
+  --accent-hover: var(--amber-400);
+  --accent-ink: var(--carbon-950);
+  --accent-tint: var(--amber-950);
+  --accent-border: var(--amber-700);
+
+  --wa-bg: var(--emerald-600);
+  --wa-hover: var(--emerald-700);
+  --wa-ink: var(--titanium-50);
+
+  --tag-new-bg: var(--emerald-950);
+  --tag-new-border: var(--emerald-750);
+  --tag-new-fg: var(--emerald-300);
+
+  --tag-grade-bg: var(--slate-950);
+  --tag-grade-border: var(--slate-700);
+  --tag-grade-fg: var(--slate-300);
+
+  --tag-confirm-bg: var(--carbon-800);
+  --tag-confirm-border: var(--steel-500);
+  --tag-confirm-fg: var(--steel-300);
+
+  --status-open-fg: var(--emerald-300);
+  --status-closed-fg: var(--amber-400);
+
+  --err-fg: var(--red-300);
+  --err-bg: var(--red-950);
+  --err-border: var(--red-700);
+
+  --focus-ring: var(--amber-400);
+  --backdrop-scrim: rgb(5 7 10 / 0.72);
+  --grid-hairline: rgb(255 255 255 / 0.032);
+  --bevel-top: inset 0 1px 0 rgb(255 255 255 / 0.045);
+
+  --container-max: 1240px;
+  --header-h: 68px;
+  --dock-h: 64px;
+  --btn-h: 44px;
+  --input-h: 44px;
+  --card-radius: 6px;
+  --control-radius: 4px;
+  --z-header: 90;
+  --z-dock: 100;
+  --z-overlay: 150;
+  --z-toast: 220;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur-base: 220ms;
+}
